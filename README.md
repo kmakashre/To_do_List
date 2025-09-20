@@ -1,16 +1,26 @@
-# to_do_list
+# To-Do List App (Flutter)
 
-A new Flutter project.
+A simple and interactive **To-Do List application** built with **Flutter** that allows users to manage their daily tasks efficiently.
 
-## Getting Started
+## Features
+- **Add new tasks** quickly using a text input field  
+- **Edit existing tasks** with a dialog pop-up  
+- **Delete tasks** easily  
+- **Dynamic task list** displayed in a scrollable view  
+- **User-friendly and responsive UI**  
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- **Frontend:** Flutter  
+- **State Management:** setState (for simple dynamic updates)  
 
-A few resources to get you started if this is your first Flutter project:
+## How It Works
+1. User types a task in the input field and clicks **+** to add it.  
+2. Tasks are displayed in a scrollable **ListView**.  
+3. User can **edit a task** by clicking the edit icon → updates are saved instantly.  
+4. User can **delete a task** by clicking the delete icon → task is removed from the list.  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Future Enhancements
+- Persist tasks locally using **SQLite** or **SharedPreferences**  
+- Add **task categories and priorities**  
+- Add **reminder notifications** for tasks  
+- Implement **dark mode** for better user experience  
